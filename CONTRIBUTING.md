@@ -30,7 +30,7 @@ Write the description in lower case and start with a verb. Split unrelated chang
 
 ## Before opening a pull request
 
-For changes to the renderer, build and run both versions with the [same release settings](Readme.md#building-and-running). Keep their outputs separate. Each run writes `out.ppm` in the working directory and replaces the previous image.
+For changes to the renderer, build and run both versions with the [same release settings](README.md#building-and-running). Keep their outputs separate. Each run writes `out.ppm` in the working directory and replaces the previous image.
 
 On Linux, you can compare two builds of the original scene like this. Run it from the repository root with the unchanged executable in `build/before/` and the new one in `build/after/`.
 

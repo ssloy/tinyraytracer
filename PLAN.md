@@ -1,6 +1,6 @@
 # Raytracer Go Brrr plan
 
-This is our internal plan for what we want to optimize, in what order and who works on each part. The [README](Readme.md) explains how the ray tracer works.
+This is our internal plan for what we want to optimize, in what order and who works on each part. The [README](README.md) explains how the ray tracer works.
 
 **Presentation:** Monday, 11 January 2027.
 
